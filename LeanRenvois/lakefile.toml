@@ -1,0 +1,6 @@
+name = "LeanRenvois"
+version = "0.1.0"
+defaultTargets = ["LeanRenvois"]
+
+[[lean_lib]]
+name = "LeanRenvois"
