@@ -15,15 +15,17 @@
 9. Envoyé au mauvais tribunal par un article supprimé — article R3326-1.
 10. Contester devant un tribunal qui n'existe plus — article R2331-3.
 
-**283 renvois du Code du travail en vigueur pointent vers un article qui n'existe plus.** Ils se trouvent dans 228 articles, dont 80 dans la partie législative. Chaque cas est vérifié sur la base officielle LEGI de la DILA et prouvé par un théorème [Lean 4](https://lean-lang.org).
+**314 renvois du Code du travail en vigueur pointent vers un article, ou une subdivision d'article (« 2° », « II »), qui n'existe plus.** Ils se trouvent dans 256 articles, dont 84 dans la partie législative : 283 cas publiés le 3 décembre, 31 ajoutés le 15 décembre (voir [Mise à jour du 15 décembre 2026](#mise-à-jour-du-15-décembre-2026)). Chaque cas est vérifié sur la base officielle LEGI de la DILA et prouvé par un théorème [Lean 4](https://lean-lang.org).
 
 Date de référence : 3 décembre 2026. Inspiré de [dvns-law](https://github.com/dg996/dvns-law) (droit italien) et de [Lexifina](https://github.com/lexifina/lean-us-law) (droit américain).
 
 > **Expérience.** Ce n'est ni un avis juridique ni une liste officielle. Aucun juriste n'a encore relu ces cas.
 
-| Renvois cassés | Articles touchés | Partie législative | Ancienneté médiane |
-|---:|---:|---:|---:|
-| **283** | **228** | **80** | **8,9 ans** (max. 42) |
+| Lot | Renvois cassés | Articles touchés | Partie législative | Ancienneté médiane |
+|---|---:|---:|---:|---:|
+| **Total** | **314** | **256** | **84** | — |
+| Campagne initiale (3 déc.) | 283 | 228 | 80 | 8,9 ans (max. 42) |
+| Mise à jour (15 déc.) | 31 | 30 | 4 | — |
 
 ## Ce qui est cassé
 
@@ -175,4 +177,4 @@ cd LeanRenvois && lake build    # Lean 4.36.0, sans Mathlib, sans sorry
 
 ## English summary
 
-283 cross-references in the French Labour Code (in force on 3 December 2026) point to provisions that are repealed, transferred or never existed. They sit in 228 articles, 80 of them in the statutory part. Every case is checked against the official LEGI database (DILA open data) and proved by a Lean 4 theorem. Main cause: the 2017 works-council reform. Inspired by dvns-law (Italy) and Lexifina (US).
+314 cross-references in the French Labour Code (in force on 3 December 2026) point to provisions, or subdivisions of provisions, that are repealed, transferred or never existed. They sit in 256 articles, 84 of them in the statutory part: 283 cases from the first release and 31 added on 15 December 2026. Every case is checked against the official LEGI database (DILA open data) and proved by a Lean 4 theorem. Main cause: the 2017 works-council reform. Inspired by dvns-law (Italy) and Lexifina (US).
