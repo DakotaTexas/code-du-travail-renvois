@@ -1,5 +1,20 @@
 # Renvois cassés dans le Code du travail
 
+## La campagne
+
+[Lisez les 10 histoires de « Beau comme du Kafka » et votez pour la plus absurde.](https://kafkacode.pages.dev)
+
+1. La clope au bureau, verbalisée avec une adresse périmée — article L8112-2.
+2. Mise en demeure : 1 mois pour obéir à une règle morte — article R4721-5.
+3. Un dossier complet pour une exonération rayée de la loi — article L7232-1-1.
+4. Même la Cour de cassation cite l'article mort — article R2331-3.
+5. Le droit d'être entendu, à une adresse qui n'existe plus — article R5323-13.
+6. Déclarer ses salariés pour un remboursement fantôme — article R3232-5.
+7. Amiante : le chantier bloqué par une pièce supprimée — article R4412-133.
+8. La facture de l'article fantôme — article D3323-14.
+9. Envoyé au mauvais tribunal par un article supprimé — article R3326-1.
+10. Contester devant un tribunal qui n'existe plus — article R2331-3.
+
 **283 renvois du Code du travail en vigueur pointent vers un article qui n'existe plus.** Ils se trouvent dans 228 articles, dont 80 dans la partie législative. Chaque cas est vérifié sur la base officielle LEGI de la DILA et prouvé par un théorème [Lean 4](https://lean-lang.org).
 
 Date de référence : 3 décembre 2026. Inspiré de [dvns-law](https://github.com/dg996/dvns-law) (droit italien) et de [Lexifina](https://github.com/lexifina/lean-us-law) (droit américain).
@@ -44,6 +59,59 @@ Date de référence : 3 décembre 2026. Inspiré de [dvns-law](https://github.co
 | R. 7345-24 | R. 7545-21 | n'existe pas ; faute de frappe probable pour R. 7345-21 |
 
 La liste complète est dans [resultats/renvois.csv](resultats/renvois.csv) et [resultats/renvois.json](resultats/renvois.json).
+
+## Mise à jour du 15 décembre 2026
+
+Une vérification indépendante ajoute **31 renvois** : **6 vers un article absent ou abrogé** et **25 vers une subdivision absente ou abrogée**. Les 283 cas de la campagne initiale restent dans [renvois.csv](resultats/renvois.csv). Les nouveaux cas figurent dans [renvois-v2.csv](resultats/renvois-v2.csv) et [renvois-v2.json](resultats/renvois-v2.json).
+
+### Articles
+
+| Article qui cite | Renvoi | Ce qui manque | Source Légifrance |
+|---|---|---|---|
+| R7122-16 | R4622-1 | numéro inexistant | [texte](https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000049816490) |
+| R5523-15-43 | R5132-18-1 | numéro inexistant | [texte](https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000050742418) |
+| R4524-1 | 104-8 (Code minier) | abrogé | [texte](https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000018529642) |
+| R1457-1 | 355 (Code de procédure civile) | abrogé | [texte](https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000018535948) |
+| L3253-23 | 89 (Code du domaine public fluvial et de la navigation intérieure) | abrogé | [texte](https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000044073381) |
+| R7122-16 | R312-4 (Code de la sécurité sociale) | abrogé | [texte](https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000049816490) |
+
+### Subdivisions
+
+| Article qui cite | Renvoi | Ce qui manque | Source Légifrance |
+|---|---|---|---|
+| D1251-33 | 3° de D1251-33 | subdivision absente | [texte](https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000018537312) |
+| D8233-2 | 4° de D8233-1 | subdivision absente | [texte](https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000018520666) |
+| L2254-2 | 1° du I de L2253-1 | subdivision absente | [texte](https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000037385300) |
+| D3335-3 | 2° de L3323-2 | subdivision abrogée | [texte](https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000018533050) |
+| D3324-34 | 2° de L3323-2 | subdivision abrogée | [texte](https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000027799506) |
+| D3324-43 | 2° de L3323-2 | subdivision abrogée | [texte](https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000018533194) |
+| R4741-1-1 | 2° du V de L4161-1 | subdivision absente | [texte](https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000031818112) |
+| L4162-5 | 1° du I de L4162-4 | subdivision absente | [texte](https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000037385292) |
+| R5123-12 | 2° de L5123-2 | subdivision abrogée | [texte](https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000018527010) |
+| D5213-91 | IV de L5213-2-1 | subdivision absente | [texte](https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000033730551) |
+| R5522-66 | 1° de L5522-23 | subdivision absente | [texte](https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000018524438) |
+| R5522-71 | 2° de L5522-23 | subdivision absente | [texte](https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000018524426) |
+| R5522-80 | 2° de L5522-23 | subdivision absente | [texte](https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000018524408) |
+| R6211-6 | 3° de L6123-1 | subdivision absente | [texte](https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000038060882) |
+| D6241-27 | 1° du II de L6131-4 | subdivision absente | [texte](https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000047851979) |
+| R6331-46 | 5° de L6331-6 | subdivision absente | [texte](https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000018522864) |
+| R1233-9 | 1° de R1233-6 | subdivision absente | [texte](https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000036483247) |
+| R2312-50 | 1° de R2312-51 | subdivision absente | [texte](https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000036413336) |
+| R4451-58 | I de R4451-64 | subdivision absente | [texte](https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000053220713) |
+| R4451-111 | I de R4451-64 | subdivision absente | [texte](https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000047715574) |
+| D4163-30-3 | 3° de R6123-25 | subdivision absente | [texte](https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000047960220) |
+| R8242-2 | 4° de R8242-1 | subdivision absente | [texte](https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000018520650) |
+| R3261-13-1 | III de L224-7 (Code de l'environnement) | subdivision abrogée | [texte](https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000044338432) |
+| R3423-12 | III de L224-7 (Code de l'environnement) | subdivision abrogée | [texte](https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000044338426) |
+| L6241-1 | II de L422-4 (Code de la construction et de l'habitation) | subdivision absente | [texte](https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000053564455) |
+
+Le script [`verifier_v2.py`](scripts/verifier_v2.py) compare les renvois écrits et les liens du corpus aux versions LEGI en vigueur au 3 décembre 2026. La relecture des phrases sources et des subdivisions cibles a retenu 31 des 53 nouveaux candidats ; 21 ont été rejetés et 1 reste douteux.
+
+Parmi les 31 cas ajoutés, **16** recoupent les signalements du projet [anonyme2704/legi-milei-V3](https://github.com/anonyme2704/legi-milei-V3), qui a aidé à orienter la recherche.
+
+Les 31 nouveaux cas ont chacun un théorème dans [`RenvoisV2.lean`](LeanRenvois/LeanRenvois/RenvoisV2.lean). Le modèle distingue la version cible en vigueur, ses subdivisions et celles marquées « Abrogé ».
+
+Pour régénérer ces théorèmes : `python3 scripts/gen_lean_v2.py legi.db resultats/renvois-v2.json LeanRenvois/LeanRenvois/RenvoisV2.lean`, puis `cd LeanRenvois && lake build`.
 
 ## Méthode
 

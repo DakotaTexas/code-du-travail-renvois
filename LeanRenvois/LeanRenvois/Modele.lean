@@ -45,6 +45,31 @@ def Renvoi.casse (r : Renvoi) (d : Nat) : Bool :=
   | none   => true
   | some c => !c.enVigueur d
 
+/-- Une version de l'article cible et ses subdivisions, y compris celles abrogées. -/
+structure VersionSubdivision where
+  version : Version
+  subdivisions : List String
+  abrogees : List String
+  deriving Repr
+
+structure CibleSubdivision where
+  code : String
+  num : String
+  versions : List VersionSubdivision
+  deriving Repr
+
+structure RenvoiSubdivision where
+  source : Article
+  cible : CibleSubdivision
+  subdivision : String
+  deriving Repr
+
+/-- Une subdivision manque si son libellé est absent ou explicitement abrogé. -/
+def RenvoiSubdivision.casse (r : RenvoiSubdivision) (d : Nat) : Bool :=
+  r.source.enVigueur d && r.cible.versions.any (fun v =>
+    v.version.vivante d &&
+    (!v.subdivisions.contains r.subdivision || v.abrogees.contains r.subdivision))
+
 /-- La date de référence du corpus. -/
 def dateRef : Nat := 20261203
 
