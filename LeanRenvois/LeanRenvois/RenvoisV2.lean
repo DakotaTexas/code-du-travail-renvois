@@ -126,4 +126,44 @@ theorem v0029_L6241_1__L422_4 :
 theorem v0030_R7122_16__R312_4 :
     Renvoi.casse ⟨{ code := "Code du travail", num := "R7122-16", versions := [⟨20080501, 20110826, .modifie⟩, ⟨20110826, 20191001, .modifie⟩, ⟨20191001, 20240701, .modifie⟩, ⟨20240701, 29990101, .vigueur⟩] }, some { code := "Code de la sécurité sociale.", num := "R312-4", versions := [⟨19851221, 20170506, .abroge⟩] }⟩ dateRef = true := by decide
 
+/-- L1233-58 → L2325-35  -/
+theorem v0031_L1233_58__L2325_35 :
+    Renvoi.casse ⟨{ code := "Code du travail", num := "L1233-58", versions := [⟨20080501, 20120324, .modifie⟩, ⟨20120324, 20130701, .modifie⟩, ⟨20130701, 20140701, .modifie⟩, ⟨20140701, 20140628, .annule⟩, ⟨20140701, 20150808, .modifie⟩, ⟨20150808, 20160101, .modifie⟩, ⟨20160101, 20180101, .modifie⟩, ⟨20180101, 20171222, .annule⟩, ⟨20180101, 29990101, .vigueur⟩] }, some { code := "Code du travail", num := "L2325-35", versions := [⟨20080501, 20090514, .modifie⟩, ⟨20090514, 20120324, .modifie⟩, ⟨20120324, 20130701, .modifie⟩, ⟨20130701, 20140402, .modifie⟩, ⟨20140402, 20160101, .modifie⟩, ⟨20160101, 20160810, .modifie⟩, ⟨20160810, 20180101, .abroge⟩] }⟩ dateRef = true := by decide
+
+/-- L1233-58 → L4614-12-1  -/
+theorem v0032_L1233_58__L4614_12_1 :
+    Renvoi.casse ⟨{ code := "Code du travail", num := "L1233-58", versions := [⟨20080501, 20120324, .modifie⟩, ⟨20120324, 20130701, .modifie⟩, ⟨20130701, 20140701, .modifie⟩, ⟨20140701, 20140628, .annule⟩, ⟨20140701, 20150808, .modifie⟩, ⟨20150808, 20160101, .modifie⟩, ⟨20160101, 20180101, .modifie⟩, ⟨20180101, 20171222, .annule⟩, ⟨20180101, 29990101, .vigueur⟩] }, some { code := "Code du travail", num := "L4614-12-1", versions := [⟨20130701, 20160101, .modifie⟩, ⟨20160101, 20180101, .abroge⟩] }⟩ dateRef = true := by decide
+
+/-- D5213-91 → L323-8-6-1  -/
+theorem v0033_D5213_91__L323_8_6_1 :
+    Renvoi.casse ⟨{ code := "Code du travail", num := "D5213-91", versions := [⟨20170101, 29990101, .vigueur⟩] }, some { code := "Code du travail", num := "L323-8-6-1", versions := [⟨20060101, 20100301, .modifie⟩, ⟨20100301, 20100501, .modifie⟩, ⟨20100501, 20110701, .modifie⟩, ⟨20110701, 20110731, .modifie⟩, ⟨20110731, 20160422, .modifie⟩, ⟨20160422, 20170302, .modifie⟩, ⟨20170302, 20200101, .abroge⟩, ⟨20200101, 20190808, .annule⟩] }⟩ dateRef = true := by decide
+
+/-- R5212-2-3 → L5212-5-1  -/
+theorem v0034_R5212_2_3__L5212_5_1 :
+    Renvoi.casse ⟨{ code := "Code du travail", num := "R5212-2-3", versions := [⟨20161028, 29990101, .vigueur⟩] }, some { code := "Code du travail", num := "L5212-5-1", versions := [⟨20160101, 20200101, .abroge⟩, ⟨20200101, 20190823, .annule⟩, ⟨20200101, 20190524, .annule⟩] }⟩ dateRef = true := by decide
+
+/-- R5213-9 → D526  -/
+theorem v0035_R5213_9__D526 :
+    Renvoi.casse ⟨{ code := "Code du travail", num := "R5213-9", versions := [⟨20080501, 20200207, .modifie⟩, ⟨20200207, 29990101, .vigueur⟩] }, some { code := "Code des pensions militaires d'invalidité et des victimes de la guerre", num := "D526", versions := [⟨19510428, 20040327, .modifie⟩, ⟨20040327, 20050929, .modifie⟩, ⟨20050929, 20170101, .abroge⟩] }⟩ dateRef = true := by decide
+
+/-- R5221-3 → L313-17  -/
+theorem v0036_R5221_3__L313_17 :
+    Renvoi.casse ⟨{ code := "Code du travail", num := "R5221-3", versions := [⟨20080501, 20090601, .modifie⟩, ⟨20090601, 20110908, .modifie⟩, ⟨20110908, 20140822, .modifie⟩, ⟨20140822, 20161101, .modifie⟩, ⟨20161101, 20190101, .modifie⟩, ⟨20190101, 20190301, .modifie⟩, ⟨20190301, 20210401, .modifie⟩, ⟨20210401, 20210501, .modifie⟩, ⟨20210501, 20210401, .annule⟩, ⟨20210501, 29990101, .vigueur⟩] }, some { code := "Code de l'entrée et du séjour des étrangers et du droit d'asile", num := "L313-17", versions := [⟨20161101, 20190301, .modifie⟩, ⟨20190301, 20210501, .abroge⟩] }⟩ dateRef = true := by decide
+
+/-- R5423-3 → L524-5  -/
+theorem v0037_R5423_3__L524_5 :
+    Renvoi.casse ⟨{ code := "Code du travail", num := "R5423-3", versions := [⟨20080501, 20190901, .modifie⟩, ⟨20190901, 20191101, .modifie⟩, ⟨20191101, 20220617, .modifie⟩, ⟨20220617, 29990101, .vigueur⟩] }, some { code := "Code de la sécurité sociale", num := "L524-5", versions := [⟨20060324, 20090601, .abroge⟩] }⟩ dateRef = true := by decide
+
+/-- R8124-15 → 25 bis  -/
+theorem v0038_R8124_15__25_bis :
+    Renvoi.casse ⟨{ code := "Code du travail", num := "R8124-15", versions := [⟨20170415, 29990101, .vigueur⟩] }, some { code := "Loi n° 83-634 du 13 juillet 1983", num := "25 bis", versions := [⟨20160422, 20220301, .abroge⟩] }⟩ dateRef = true := by decide
+
+/-- R8124-16 → 25 ter  -/
+theorem v0039_R8124_16__25_ter :
+    Renvoi.casse ⟨{ code := "Code du travail", num := "R8124-16", versions := [⟨20170415, 29990101, .vigueur⟩] }, some { code := "Loi n° 83-634 du 13 juillet 1983", num := "25 ter", versions := [⟨20160422, 20200201, .modifie⟩, ⟨20200201, 20220301, .abroge⟩] }⟩ dateRef = true := by decide
+
+/-- R8124-17 → 25 septies  -/
+theorem v0040_R8124_17__25_septies :
+    Renvoi.casse ⟨{ code := "Code du travail", num := "R8124-17", versions := [⟨20170415, 29990101, .vigueur⟩] }, some { code := "Loi n° 83-634 du 13 juillet 1983", num := "25 septies", versions := [⟨20160422, 20200201, .modifie⟩, ⟨20200201, 20200201, .modifie⟩, ⟨20200201, 20220301, .abroge⟩, ⟨20230101, 20220301, .annule⟩] }⟩ dateRef = true := by decide
+
 end Renvois.ReperesV2

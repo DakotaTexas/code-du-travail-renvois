@@ -15,33 +15,36 @@
 9. Envoyé au mauvais tribunal par un article supprimé — article R3326-1.
 10. Contester devant un tribunal qui n'existe plus — article R2331-3.
 
-**314 renvois du Code du travail en vigueur pointent vers un article, ou une subdivision d'article (« 2° », « II »), qui n'existe plus.** Ils se trouvent dans 256 articles, dont 84 dans la partie législative : 283 cas publiés le 3 décembre, 31 ajoutés le 15 décembre (voir [Mise à jour du 15 décembre 2026](#mise-à-jour-du-15-décembre-2026)). Chaque cas est vérifié sur la base officielle LEGI de la DILA et prouvé par un théorème [Lean 4](https://lean-lang.org).
+**324 renvois du Code du travail en vigueur pointent vers un article, ou une subdivision d'article (« 2° », « II »), qui n'existe plus.** Ils se trouvent dans 261 articles distincts : 68 articles législatifs (L) et 193 articles réglementaires (R ou D). Les renvois se répartissent en 86 dans la partie législative et 238 dans la partie réglementaire : 283 cas publiés le 3 décembre, 31 ajoutés le 15 décembre et 10 ajoutés le 16 décembre. Chaque cas est vérifié sur la base officielle LEGI de la DILA et prouvé par un théorème [Lean 4](https://lean-lang.org).
 
-Date de référence : 3 décembre 2026. Inspiré de [dvns-law](https://github.com/dg996/dvns-law) (droit italien) et de [Lexifina](https://github.com/lexifina/lean-us-law) (droit américain).
+Date de référence : 3 décembre 2026 pour les premiers lots ; les 10 renvois du 16 décembre ont aussi été contrôlés ce jour-là. Inspiré de [dvns-law](https://github.com/dg996/dvns-law) (droit italien) et de [Lexifina](https://github.com/lexifina/lean-us-law) (droit américain).
 
 > **Expérience.** Ce n'est ni un avis juridique ni une liste officielle. Aucun juriste n'a encore relu ces cas.
 
-| Lot | Renvois cassés | Articles touchés | Partie législative | Ancienneté médiane |
+| Lot | Renvois cassés | Articles touchés dans le lot | Renvois de la partie L | Ancienneté médiane |
 |---|---:|---:|---:|---:|
-| **Total** | **314** | **256** | **84** | — |
+| **Total** | **324** | **261** | **86** | — |
 | Campagne initiale (3 déc.) | 283 | 228 | 80 | 8,9 ans (max. 42) |
 | Mise à jour (15 déc.) | 31 | 30 | 4 | — |
+| Mise à jour (16 déc.) | 10 | 9 | 2 | — |
 
 ## Ce qui est cassé
 
 | Article cité | Nombre |
 |---|---:|
-| Code du travail | 215 |
-| Autres codes (sécurité sociale, action sociale, construction, etc.) | 45 |
-| Lois, décrets et ordonnances | 23 |
+| Code du travail | 243 |
+| Autres codes (sécurité sociale, action sociale, construction, etc.) | 55 |
+| Lois, décrets et ordonnances | 26 |
 
 | Statut de l'article cité | Nombre |
 |---|---:|
-| Abrogé | 229 |
-| Numéro qui n'existe pas | 27 |
+| Abrogé | 242 |
+| Numéro qui n'existe pas | 29 |
 | Transféré sous un autre numéro | 19 |
 | Jamais entré en vigueur | 6 |
-| Autre (périmé, plus en vigueur) | 2 |
+| Subdivision absente | 19 |
+| Subdivision abrogée | 6 |
+| Autre (périmé, plus en vigueur, supprimé) | 3 |
 
 **La cause principale : la réforme du CSE en 2017.** Le comité d'entreprise et le CHSCT ont été remplacés par le comité social et économique. Beaucoup d'articles renvoient encore à leurs anciennes règles. Textes abrogeants les plus fréquents, selon LEGI :
 
@@ -111,9 +114,28 @@ Le script [`verifier_v2.py`](scripts/verifier_v2.py) compare les renvois écrits
 
 Parmi les 31 cas ajoutés, **16** recoupent les signalements du projet [anonyme2704/legi-milei-V3](https://github.com/anonyme2704/legi-milei-V3), qui a aidé à orienter la recherche.
 
-Les 31 nouveaux cas ont chacun un théorème dans [`RenvoisV2.lean`](LeanRenvois/LeanRenvois/RenvoisV2.lean). Le modèle distingue la version cible en vigueur, ses subdivisions et celles marquées « Abrogé ».
+Les 41 cas ajoutés ont chacun un théorème dans [`RenvoisV2.lean`](LeanRenvois/LeanRenvois/RenvoisV2.lean). Le modèle distingue la version cible en vigueur, ses subdivisions et celles marquées « Abrogé ».
 
 Pour régénérer ces théorèmes : `python3 scripts/gen_lean_v2.py legi.db resultats/renvois-v2.json LeanRenvois/LeanRenvois/RenvoisV2.lean`, puis `cd LeanRenvois && lake build`.
+
+## Mise à jour du 16 décembre 2026
+
+Dix renvois supplémentaires ont été repérés dans les liens de citation Légifrance. Les articles sources sont en vigueur. Aucune version des articles cités n'est en vigueur dans LEGI au 16 décembre 2026.
+
+| Article qui cite | Renvoi | Statut | Source Légifrance |
+|---|---|---|---|
+| L1233-58 | L2325-35 (Code du travail) | abrogé depuis le 2018-01-01 | [texte](https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000036261741) |
+| L1233-58 | L4614-12-1 (Code du travail) | abrogé depuis le 2018-01-01 | [texte](https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000036261741) |
+| D5213-91 | L323-8-6-1 (Code du travail) | abrogé depuis le 2020-01-01 | [texte](https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000033730551) |
+| R5212-2-3 | L5212-5-1 (Code du travail) | abrogé depuis le 2020-01-01 | [texte](https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000033310292) |
+| R5213-9 | D526 (Code des pensions militaires d'invalidité et des victimes de guerre) | abrogé depuis le 2017-01-01 | [texte](https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000041541598) |
+| R5221-3 | L313-17 (CESEDA) | abrogé depuis le 2021-05-01 | [texte](https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000043325451) |
+| R5423-3 | L524-5 (Code de la sécurité sociale) | abrogé depuis le 2009-06-01 | [texte](https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000045920175) |
+| R8124-15 | 25 bis (loi n° 83-634 du 13 juillet 1983) | abrogé depuis le 2022-03-01 | [texte](https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000034423193) |
+| R8124-16 | 25 ter (même loi) | abrogé depuis le 2022-03-01 | [texte](https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000034423229) |
+| R8124-17 | 25 septies (même loi) | sans version en vigueur depuis le 2022-03-01 | [texte](https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000034423243) |
+
+Deux candidats ont été écartés : R5142-3 → R242-1 renvoie en réalité au Code de la sécurité sociale, où l'article est en vigueur ; L3332-15 → 220 quater A du CGI est seulement périmé et reste douteux.
 
 ## Méthode
 
@@ -177,4 +199,4 @@ cd LeanRenvois && lake build    # Lean 4.36.0, sans Mathlib, sans sorry
 
 ## English summary
 
-314 cross-references in the French Labour Code (in force on 3 December 2026) point to provisions, or subdivisions of provisions, that are repealed, transferred or never existed. They sit in 256 articles, 84 of them in the statutory part: 283 cases from the first release and 31 added on 15 December 2026. Every case is checked against the official LEGI database (DILA open data) and proved by a Lean 4 theorem. Main cause: the 2017 works-council reform. Inspired by dvns-law (Italy) and Lexifina (US).
+324 cross-references in the French Labour Code point to provisions, or subdivisions of provisions, that are repealed, transferred or never existed. They sit in 261 distinct articles: 68 statutory (L) and 193 regulatory (R or D). The cases comprise 283 from the first release, 31 added on 15 December 2026, and 10 added on 16 December 2026. Every case is checked against the official LEGI database (DILA open data) and proved by a Lean 4 theorem. Main cause: the 2017 works-council reform. Inspired by dvns-law (Italy) and Lexifina (US).
